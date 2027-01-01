@@ -1,18 +1,4 @@
 [tools]
-claude = "2.1.358"
-node = "26.15.1"
-# https://github.com/yarnpkg/berry/issues/7182
-"npm:renovate" = { version = "45.52.0", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 pinact = "5.0.2"
 "pipx:gdown" = "7.0.1"
 uv = "0.14.0"
-
-[tasks.renovate-validate]
-description = "Validate .github/renovate.json"
-run = "renovate-config-validator --strict"
-env = { RENOVATE_X_IGNORE_RE2 = "true" }
-
-[tasks.renovate-dry-run]
-description = "Report what Renovate would raise, changing nothing"
-run = "renovate --platform=local --report-type=logging"
-env = { RENOVATE_X_IGNORE_RE2 = "true" }
