@@ -29,7 +29,7 @@ jobs:
     - run: resizer --version
     - run: pipx install gdown
     - run: gdown --version
-    - uses: mfinelli/setup-imagemagick@7bcb45380be40873a59cc0d4a457ec9228b6c84c # v8.0.0
+    - uses: mfinelli/setup-imagemagick@e3d1769ddba824e0b7db41328c1239c2e6d7506f # v9.0.0
     - run: magick --version | sed -n 1p
 
     - run: ./ci.sh
