@@ -1,4 +1,3 @@
 [tools]
-pinact = "5.0.2"
 "pipx:gdown" = "7.0.1"
 uv = "0.14.0"
